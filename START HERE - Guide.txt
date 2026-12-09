@@ -1,0 +1,195 @@
+SARFARAAZ SARCO - STOCK & DEALER ORDER APP
+Sarfaraaz Khan · E32114 · Al Seeb Technical Est. (SARCO) LLC
+=============================================================
+
+WHAT IS IN THIS ZIP
+-------------------
+Upload these 7 files to GitHub (all together):
+    index.html, sw.js, manifest.json, icon-180.png, icon-192.png, icon-512.png, README.md
+
+Keep for yourself (do not upload):
+    Sarfaraaz Sarco.html   - offline app, double-click on a laptop (no internet needed)
+    Draft Order Sheet.pdf  - clean SARCO order sheet without dealer stamp / sign
+    START HERE - Guide.txt - this guide
+
+
+PUT THE APP ON GITHUB (first time, on a laptop)
+-----------------------------------------------
+1. Unzip this file.
+2. Go to github.com and sign in (or Sign up, free).
+3. Click + (top right) > New repository.
+   Name: sarfaraaz-sarco   Choose: Public   Click: Create repository
+4. Click "uploading an existing file".
+5. Select the 7 GitHub files (index.html, sw.js, manifest.json, 3 icons,
+   README.md) and drag them into the GitHub page. Click: Commit changes.
+6. Click Settings > Pages. Under Branch choose "main" and "/ (root)". Click Save.
+7. Wait 2 minutes. Your app link appears at the top of the Pages screen:
+   https://YOUR-USERNAME.github.io/sarfaraaz-sarco/
+
+INSTALL ON YOUR DEVICES
+-----------------------
+iPhone  : open the link in Safari > Share > Add to Home Screen > Add
+Android : open the link in Chrome > three dots > Install app (or Add to Home screen)
+Laptop  : open the link in Chrome or Edge > install icon at the end of the address bar
+
+UPDATING THE APP LATER
+----------------------
+On GitHub open sarfaraaz-sarco > Add file > Upload files.
+Drag in the new GitHub files (they replace the old ones).
+Click Commit changes. Phones update the next time the app opens online.
+
+
+HOME PAGE
+---------
+Tap the SARCO logo / name at the top on ANY page to close everything and
+go back to the home page. Each option on the home page has its own search:
+  OFFERS        type a model: shows RRP (WAS) and offer price (NOW).
+                If it is not on offer it says "This model is not in offer".
+  FIND STOCK    type a model: confirmed and free stock for Sohar 401 and
+                Khazaen SAR01.
+  TAKE ORDERS   type the dealer name or code, tap the dealer: the order page
+                opens with that dealer chosen.
+  RRP PRICE     type a model or name: RRP before / with VAT; if it is on
+                offer it says "This model is in offer" with the offer price.
+  MY PRICE VS MARKET  type a model, tap it: your RRP and offer (before VAT,
+                VAT, with VAT) and a "Check" button for each shop in Oman
+                (Sharaf DG, eXtra, Lulu, Nesto, Hypermax, Carrefour, Amazon,
+                Noon, Danube Home, Google Shopping). Type the price you see
+                and Save: the app shows who is cheaper and by how much.
+                "Market cheaper" lists every model a shop sells below your RRP.
+ARE YOU LOOKING FOR ...?  In every MODEL search box: if no model matches
+                what you typed, the app suggests the closest model (at least a
+                50% match). Tap YES and it is shown. Dealer searches show only
+                dealers whose name or code matches.
+Small buttons: Basket, Orders, Dealers, Detail offer, WhatsApp, Upload,
+Market cheaper list. The workbook upload box is at the bottom.
+
+DAILY USE
+---------
+1. Main screen > Daily sheets > "Upload workbook"
+   Choose your DEALER_APP workbook. The app reads:
+   - MAIN SHEET: item code, name, type, RRP, confirmed stock Sohar (401)
+     and Khazaen (SAR01), stock date.
+   - RAW OFFER: offer models, offer price (INVOICE PRICE / NET DP, excl. VAT)
+     and the date in the title, e.g. "PROMO TILL 30-NOV-2026".
+     Offer models that are not in the MAIN SHEET are added with 0 stock.
+   EVERY upload deletes the old data and shows the new workbook only.
+   The box shows "Last stock upload: date time" and the stock date in the sheet.
+
+PRICE RULES (read from the RAW sheets of the workbook)
+   - Samsung: RAW SAMSUNG RRP, column "RRP Without VAT" (price before VAT).
+   - Candy built-in: RAW CANDU BUILTIN RRP, column "Dealer Nett (VAT)",
+     which INCLUDES VAT; the app divides by 1.05 for the price before VAT.
+   - Offers: RAW OFFER, "INVOICE PRICE (NET DP)" before VAT
+     (the "INVOICE PRICE (NET DP) With VAT" column includes VAT).
+   - Stock: RAW SAMSUNG STOCK, RAW SAMSUNG TV STOCK and RAW CANDY BUILTIN
+     STOCK, confirmed stock at Sohar (401) and Khazaen (SAR01) only.
+   - Items with stock but no price row use the price of the base model
+     (e.g. -MHD); if none exists the card says "No price in the sheet".
+   SEARCH covers every item in the workbook (about 9,400), with or without
+   stock. Type part of the code or name; spelling mistakes are fine.
+
+2. Offers: no separate offer upload. Items show OFFER, WAS (RRP) and
+   NOW (offer price) with the valid dates. After the end date, items go
+   show anyway: a red note "Offer not valid: date ended" appears under the
+   price when the offer date has passed. To set or change the dates:
+   Upload & offers tab > Offer valid from / till > Save offer dates.
+
+3a. Detail offer: tap "Detail offer" (main screen or top menu). It shows the
+   DETAIL OFFER sheet of your workbook in phone view: RRP, discount, Net DP
+   (excl. and with VAT), confirmed and free stock, status, grouped by product.
+   Tap "Download PDF (phone)" or "Download Excel" to save or share it.
+
+3. Offer list for WhatsApp: tap "Offer list for WhatsApp", choose PDF or images,
+   then Share > WhatsApp (or save and attach it in WhatsApp).
+
+4. Take an order:
+   Step 1 Choose dealer (search name or code, spelling mistakes are fine).
+          If the dealer has branches, choose the branch.
+   OFFERS FIRST: after you choose the dealer, the offer items are shown first,
+          by category and type, e.g. WASHING MACHINE > Top load, Front load,
+          Washer dryer; REFRIGERATOR > Top mount, Single door. All other
+          items follow below.
+   Step 2 Search items (code or name, mistakes are fine) > Add.
+          Use - / + to change quantity, Remove to delete.
+   Step 3 Tap "Preview & confirm" at the bottom. Check the dealer's own sheet,
+          change the sheet or upload a new one if needed, then Confirm order.
+   Then download / share the order sheet PDF and the Excel order log.
+
+5. New dealer sheet: in the preview or in Dealers, tap "Upload sheet",
+   take a photo or choose the PDF, drag the 4 dots to the corners of the
+   item table, tap Straighten, check the red lines, Save.
+
+CLEAN ORDER SHEETS
+   All dealer sheets use the clean SARCO order sheet with each dealer's own
+   stamp and signature in the "Order confirmed by dealer" box.
+   Dealers without a signed sheet use the "Draft order sheet (no stamp / sign)".
+   Download the draft any time: Dealers tab > "Download draft order sheet".
+   When you upload a new dealer sheet, keep "Clean layout" ticked.
+
+6. Backup: Orders tab > Backup at the end of the day.
+   Restore on another device: Orders tab > Restore.
+   (Each phone / laptop keeps its own data.)
+
+NOTE: A free GitHub Pages site is public. Anyone with the link can open it
+and see the stock, prices and the signed dealer sheets. Share the link only
+with people who should see them.
+
+
+ONLINE MARKET PRICES (My price vs market)
+- Prices from Sharaf DG, eXtra and Lulu Oman (online, 09/12/2026), all with VAT, shown side by side: Our price | Sharaf DG | eXtra | Lulu.
+- Under each shop price: green "saves X" = the customer saves X buying from us; red "-X cheaper there" = that shop is cheaper.
+- Exact models and close models (80% or more, marked with ≈) are shown. If a ≈ model is wrong, tap "Not the same model — remove".
+- "All models" button: one table of every model with a market price, with the total difference per shop at the bottom.
+- To add a price from another shop: open the model, "Add or change a shop price".
+
+OFFERS ON THE HOME PAGE
+- If the offers' date has passed, a red "Expired" label shows under Offers, with the end date.
+
+STOCK CHECK WHEN ADDING TO AN ORDER
+- When you tap Add, the app shows green "IN STOCK" with the quantity in 401 and SAR01, or red "NO STOCK".
+- If the quantity is more than the stock, it asks "Still want to add?". Tap "Yes, add anyway" or "No".
+
+HOME SCREEN (top to bottom)
+- Top card: greeting, date and chips.
+- 1 Check stock   - 2 Take orders   - 3 Prices & offers (Offers, RRP, Price vs market)
+- 4 Orders & more (Basket, Orders, Stock list, Dealers, Detail offer, WhatsApp)   - 5 Daily sheet (Upload)
+- Tap the logo on any page to come back here.
+
+
+CLEAR OPTIONS
+- Basket: "Remove" on each line, and "Clear basket" at the top (tap twice to confirm).
+- Checkout: "Change / clear dealer" next to Dealer, and a Note box with "Clear note".
+  The note is saved with the order in Orders; it is not printed on the dealer's order sheet.
+- Every search box has a ✕ button to clear it.
+
+STOCK AS OF
+- Find stock, the stock box on the home page, the Add item box and the customer list show
+  "Stock as of <date and time of your last upload> · stock may vary minute to minute".
+- The customer PDF prints the same line at the bottom of every page.
+- Before your first upload it shows the stock date of the built-in sheet (10/11/2026).
+
+
+
+EXPIRED OFFER = RRP
+- When an offer's date has ended (or has not started yet), the app uses the RRP price everywhere:
+  Find stock, RRP, Take orders, basket, order sheet, customer list and PDF, and price vs market.
+- The old offer price still shows in red as "Offer ... ended · RRP applies", so you can see it.
+- If the basket already had an item at an expired offer price, it is changed to RRP automatically.
+
+CHECK STOCK (separate)
+1. Home, box 1 "Check stock": type the model. You see the price (with VAT and excl. VAT) and the stock
+   in Sohar 401 and Khazaen SAR01, or NO STOCK.
+2. Tap "+ Add to stock list" for each model you want to send. No stock models can be added too.
+3. Tap the yellow bar "Stock list · send image to dealer" (or the Stock list tile).
+4. Choose the dealer by tapping the name or searching, then "Send as image" (PDF also there).
+   The image shows prices and "Available" / "Not available".
+   Tick "Send with quantity" to send "Available: 12 pcs" instead.
+5. "Start a new stock check" clears the list. Stock checking never changes your orders;
+   to make an order use box 2 "Take orders".
+
+TAKE ORDERS (separate)
+1. Home, box 2 "Take orders": tap "Choose dealer" (by name or search).
+2. Type the model and tap "+ Add" (tap again for 1 more). No stock items are marked NO STOCK.
+3. Tap the yellow bar "... in order · go to basket" (or Basket).
+4. In the basket: set qty, "+ Add other model" if needed, then Preview & confirm.
